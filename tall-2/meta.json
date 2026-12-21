@@ -5,7 +5,6 @@
   "sourceFile": "tall-2.mp4",
   "segmentTime": 10,
   "subtitles": [],
-  "posterSource": "imdb:tt16085592",
-  "createdAt": "2026-12-21T05:14:04Z",
-  "imdbId": "tt16085592"
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T05:14:04Z"
 }
